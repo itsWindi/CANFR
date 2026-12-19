@@ -1,0 +1,8 @@
+torch>=2.1
+numpy
+scipy
+pandas            # only for scripts/prepare_fakeddit.py
+pillow            # only for scripts/extract_features.py
+transformers      # only for scripts/extract_features.py (CLIP)
+pytest            # tests
+# optional: vaderSentiment  (better affect anchor if installed)
